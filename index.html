@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>YouTube Clone</title>
+
+    <link rel="stylesheet" href="styl.css" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="yt-header">
+      <div class="left">
+        <i class="ri-menu-line menu"></i>
+
+        <div class="logo">
+          <img src="./white-logo-removebg-preview.png" alt="YouTube" />
+        </div>
+      </div>
+
+      <div class="center">
+
+    <input type="text" placeholder="Search" />
+        <button class="search-btn">
+          <i class="ri-search-line"></i>
+        </button>
+        <div class="mic">
+          <i class="ri-mic-line"></i>
+        </div>
+      </div>
+
+      <div class="right">
+        <i class="ri-video-add-line"></i>
+        <i class="ri-notification-3-line"></i>
+        <div class="profile">K</div>
+      </div>
+    </header>
+
+    <div class="container">
+      <aside class="sidebar">
+        <p class="active"><i class="ri-home-4-line"></i> Home</p>
+        <p><i class="ri-play-list-2-line"></i> Shorts</p>
+        <p><i class="ri-youtube-line"></i> Subscriptions</p>
+        <hr />
+        <p>You</p>
+        <p>History</p>
+      </aside>
+
+      <main class="content">
+        <div class="categories">
+          <span data-category="All" id="bg">All</span>
+          <span data-category="Music">Music</span>
+          <span data-category="JavaScript">JavaScript</span>
+          <span data-category="Live">Live</span>
+          <span data-category="Podcasts">Podcasts</span>
+          <span data-category="Machine Learning">Machine Learning</span>
+        </div>
+
+        <div class="videos">
+          
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
